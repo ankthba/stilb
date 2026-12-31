@@ -109,8 +109,8 @@ target/release/rawcodec unpack photo.stilb back.pgm
 The last command writes a PGM file with the bare sensor values, not a RAF file again.
 
 The program file is still called `rawcodec`, its working name, because the tested version is frozen. It uses
-about two cores. An X-Trans photo needs up to 60 MB of memory per megapixel (1.6 GB at 27 megapixels, 2.4 GB at
-41), a Bayer photo about 45 MB (1.1 GB at 24).
+about two cores. An X-Trans photo needs about 1.2 GB of memory at 16 megapixels, 1.6 GB at 27 and 2.4 GB at 41,
+a Bayer photo about 0.6 GB at 12 megapixels and 1.1 GB at 24.
 
 ## Check the claims
 
@@ -153,9 +153,11 @@ shasum -a 256 -c FROZEN.sha256
 ```
 
 The program that ran the test is attached to [release 2.0.0](https://github.com/ankthba/stilb/releases/tag/v2.0.0).
-Its hash is printed in the paper. Built from this source with Rust 1.93.0 on a Mac with an Apple chip, the
-program differs from it only in the 16-byte build id that the linker adds and in the signature hash over it.
-`.cargo/config.toml` is newer than the freeze. It only turns on faster instructions in builds for Intel and AMD.
+Its hash is printed in the paper. Built from this source with Rust 1.93.0 and the linker of Xcode 27.0 on a Mac
+with an Apple chip, the program differs from it only in the 16-byte build id that the linker adds and in the
+signature hash over it. An older linker from Apple arranged the program differently, so that most of its bytes
+differed, but it packed two test crops to the same files. `.cargo/config.toml` is newer than the freeze. It only
+turns on faster instructions in builds for Intel and AMD.
 
 Builds for ARM and for x86-64, the latter run under emulation on the same Mac, wrote identical files for six
 small crops, so a photo packed on one should unpack on the other. If a computer calculates differently, the

@@ -22,7 +22,7 @@ RN_NET=none RN_SUB=96 RN_DUMP=samples.bin target/release/rawcodec size crop.pgm
 ```
 
 `RN_NET=none` switches the built-in network off. Set it for `stream.py` too: the coder had no network of its own when
-these networks were trained. The command writes 96 of every 256 samples, drawn at random. A record holds the 179
+these networks were trained. The command writes 96 of every 256 samples, drawn at random, without filled autofocus pixels. A record holds the 179
 inputs as 16-bit integers in units of 1/1024, then four 32-bit floats: the two ends of the interval that the sample
 fills, the cost of the sample in bits for the coder without a network, and the class of its position.
 
