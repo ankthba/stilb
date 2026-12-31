@@ -1,0 +1,3 @@
+# Only for Intel and AMD: use the FMA and AVX2 instructions. Without them the program writes the same files, but takes several times as long.
+[target.'cfg(target_arch = "x86_64")']
+rustflags = ["-C", "target-feature=+fma,+avx2"]

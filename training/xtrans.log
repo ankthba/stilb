@@ -1,0 +1,21 @@
+340 training crops ('battery 53%', True) {'drop': '0.1', 'mix': '0.3', 'procs': '6'}
+pool 7254240 validation files 10 load 3s
+  1299   60s fresh    46M train blend -0.0283 | held-back alone -0.0825 blend -0.0718 *  battery 50%
+  2385  120s fresh    82M train blend -0.0485 | held-back alone -0.1088 blend -0.0915 *  battery 48%
+  3438  180s fresh   114M train blend -0.0581 | held-back alone -0.1193 blend -0.1033 *  battery 46%
+  4572  240s fresh   146M train blend -0.0593 | held-back alone -0.1244 blend -0.1098 *  battery 44%
+  5487  300s fresh   172M train blend -0.0623 | held-back alone -0.1244 blend -0.1115 *  battery 42%
+  6679  360s fresh   205M train blend -0.0688 | held-back alone -0.1351 blend -0.1189 *  battery 40%
+  8014  420s fresh   241M train blend -0.0706 | held-back alone -0.1403 blend -0.1225 *  battery 39%
+  9353  481s fresh   279M train blend -0.0701 | held-back alone -0.1400 blend -0.1239 *  battery 38%
+ 10869  541s fresh   324M train blend -0.0736 | held-back alone -0.1416 blend -0.1246 *  battery 38%
+ 12202  600s fresh   360M train blend -0.0741 | held-back alone -0.1405 blend -0.1236  battery 39%
+ 12203  600s fresh   360M train blend -0.0741 | held-back alone -0.1405 blend -0.1236  battery 39%
+ 12204  600s fresh   360M train blend -0.0741 | held-back alone -0.1405 blend -0.1236  battery 39%
+ 12205  600s fresh   360M train blend -0.0741 | held-back alone -0.1405 blend -0.1236  battery 39%
+ 12206  600s fresh   360M train blend -0.0741 | held-back alone -0.1405 blend -0.1236  battery 39%
+ 12207  600s fresh   360M train blend -0.0741 | held-back alone -0.1405 blend -0.1236  battery 39%
+ 12208  600s fresh   361M train blend -0.0741 | held-back alone -0.1405 blend -0.1236  battery 39%
+steps 12208 finished
+  Fujifilm_X_Pro3            codec 7.6365 net -0.0961 blend -0.0800
+  Fujifilm_X_T3              codec 6.9818 net -0.0421 blend -0.0478

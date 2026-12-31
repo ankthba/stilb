@@ -1,0 +1,7 @@
+program,picture,megapixels,pack_seconds_per_megapixel,unpack_seconds_per_megapixel,cores,memory_GB
+Stilb,crop of a Panasonic S1 II photo (Bayer),3.6,12.73,12.1,1.98,0.28
+Stilb,crop of a Fujifilm X-T4 photo (X-Trans),3.83,14.28,11.25,1.93,0.74
+Stilb,the whole Fujifilm X-T4 photo,26.7,16.4,,2.04,1.59
+Stilb,crop of a Leica M Monochrom (Typ 246) photo,7.18,1.93,1.96,1.0,0.33
+JPEG XL 0.11.2,the same Panasonic S1 II crop,3.6,25.49,0.04,1.0,0.88
+FLZ 2.2,the whole Panasonic S1 II photo,24.08,0.03,0.03,9.76,0.26

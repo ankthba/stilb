@@ -1,0 +1,7 @@
+/target/
+/extract/extract
+/scenes/
+*.pgm
+*.stilb
+__pycache__/
+.DS_Store

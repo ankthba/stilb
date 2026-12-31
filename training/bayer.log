@@ -1,0 +1,38 @@
+2948 training crops ('battery 39%', True) {'drop': '0.1', 'mix': '0.3', 'procs': '7'}
+pool 28000000 validation files 16 load 11s
+  1576   60s fresh    46M train blend +0.0140 | held-back alone +0.0849 blend -0.0103 *  battery 40%
+  3119  120s fresh    64M train blend -0.0092 | held-back alone +0.0732 blend -0.0200 *  battery 41%
+  4589  180s fresh    81M train blend -0.0116 | held-back alone +0.0718 blend -0.0226 *  battery 42%
+  6208  240s fresh   100M train blend -0.0184 | held-back alone +0.0732 blend -0.0241 *  battery 43%
+  7741  300s fresh   118M train blend -0.0212 | held-back alone +0.0788 blend -0.0242 *  battery 43%
+  9202  360s fresh   136M train blend -0.0184 | held-back alone +0.0757 blend -0.0234  battery 44%
+ 10806  420s fresh   156M train blend -0.0212 | held-back alone +0.0741 blend -0.0252 *  battery 45%
+ 12401  480s fresh   176M train blend -0.0228 | held-back alone +0.0708 blend -0.0252  battery 45%
+ 14006  540s fresh   196M train blend -0.0245 | held-back alone +0.0863 blend -0.0236  battery 46%
+ 15600  600s fresh   217M train blend -0.0239 | held-back alone +0.0879 blend -0.0250  battery 47%
+ 17242  660s fresh   238M train blend -0.0254 | held-back alone +0.0931 blend -0.0258 *  battery 48%
+ 18907  720s fresh   259M train blend -0.0226 | held-back alone +0.0935 blend -0.0271 *  battery 48%
+ 20543  780s fresh   279M train blend -0.0233 | held-back alone +0.0918 blend -0.0281 *  battery 49%
+ 22134  840s fresh   300M train blend -0.0278 | held-back alone +0.0690 blend -0.0310 *  battery 50%
+ 23728  900s fresh   321M train blend -0.0238 | held-back alone +0.0703 blend -0.0297  battery 51%
+ 25315  960s fresh   342M train blend -0.0247 | held-back alone +0.0788 blend -0.0277  battery 52%
+ 26935 1020s fresh   363M train blend -0.0173 | held-back alone +0.0818 blend -0.0261  battery 52%
+ 28560 1080s fresh   382M train blend -0.0197 | held-back alone +0.0699 blend -0.0273  battery 53%
+ 30212 1140s fresh   403M train blend -0.0207 | held-back alone +0.0581 blend -0.0293  battery 54%
+ 31945 1200s fresh   424M train blend -0.0174 | held-back alone +0.0604 blend -0.0286  battery 55%
+ 31946 1200s fresh   424M train blend -0.0174 | held-back alone +0.0604 blend -0.0286  battery 55%
+ 31947 1200s fresh   424M train blend -0.0174 | held-back alone +0.0604 blend -0.0286  battery 55%
+ 31948 1200s fresh   424M train blend -0.0174 | held-back alone +0.0604 blend -0.0286  battery 55%
+ 31949 1200s fresh   424M train blend -0.0174 | held-back alone +0.0604 blend -0.0286  battery 55%
+ 31950 1200s fresh   424M train blend -0.0174 | held-back alone +0.0604 blend -0.0286  battery 55%
+ 31951 1200s fresh   424M train blend -0.0174 | held-back alone +0.0604 blend -0.0286  battery 55%
+ 31952 1200s fresh   424M train blend -0.0174 | held-back alone +0.0604 blend -0.0286  battery 55%
+steps 31952 finished
+  Canon_EOS_5D_Mark_IV       codec 6.4194 net -0.0505 blend -0.0503
+  Canon_EOS_600D             codec 7.0451 net -0.0443 blend -0.0391
+  Nikon_D7200                codec 7.5668 net -0.0068 blend -0.0102
+  Olympus_E_PL6              codec 6.0752 net -0.0354 blend -0.0429
+  Panasonic_DMC_GX1          codec 6.4531 net -0.0236 blend -0.0278
+  Pentax_K_70                codec 5.2812 net +0.0094 blend -0.0042
+  Samsung_NX2000             codec 6.1221 net -0.0301 blend -0.0336
+  Sony_ILCE_6000             codec 5.4975 net +0.1052 blend +0.0061

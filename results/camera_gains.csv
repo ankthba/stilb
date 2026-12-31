@@ -1,0 +1,7 @@
+camera,gain_red,gain_green,gain_blue,predicted_loss,stilb_without_weights_loss,flz_loss,stilb_loss
+Nikon D2X,1.270,1,1.096,0.119,0.121,0.117,0.002
+Canon Rebel T6,1.140,1.140,1.140,0.189,0.184,0.182,0.009
+Nikon D7200,1.385,1.203,1.365,0.363,0.363,0.363,0.008
+Pentax K-70,2.000,2.000,2.000,1.000,1.000,1.000,0.013
+Olympus XZ-2,4.000,4.000,4.000,2.000,1.994,1.979,0.002
+Panasonic GF8,4.000,4.000,4.000,2.000,1.995,1.960,0.009

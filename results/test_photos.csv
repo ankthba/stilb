@@ -1,0 +1,37 @@
+camera,archive_id,archive_page,sha256,file_bytes,mosaic_width,mosaic_height,sensor,header_pattern,remark
+Canon EOS 5DS R,2974,https://raw.pixls.us/getfile.php/2974,01b94b0586419d64894ccdf2e7b9f1defeedc7b51dfcd306c622fe784181a9b8,60629932,8896,5920,Bayer,0112,
+Canon EOS 650D,862,https://raw.pixls.us/getfile.php/862,8a0038f8bc0506bf2543dda0b05422e359b6e11e802e789e345ba2339b2f37e1,21269745,5280,3528,Bayer,0112,
+Canon EOS 7D,131,https://raw.pixls.us/getfile.php/131,b5e47c5fcf7332ac03e0134926f17a338a42e68c1fd7f83e16f45f4b767544e8,25155690,5360,3516,Bayer,1201,
+Canon EOS M3,1002,https://raw.pixls.us/getfile.php/1002,6f12a02a21f64b284328ee6d3b2d1bab4439720cad2e881adf3da72592128b11,40945952,6096,4056,Bayer,0112,
+Canon EOS R6 Mark III,8963,https://raw.pixls.us/getfile.php/8963,1f533686b2230817dac98266a6cc8ffd960413c109965768b7efc05cc1ca96eb,14758612,4512,2994,Bayer,0112,
+Canon EOS Rebel T6,1208,https://raw.pixls.us/getfile.php/1208,432e968a244816ed9c7bbae1807bbc66dc6245d294e9f11cb5b3ab1fc830df5a,24114551,5344,3516,Bayer,1201,renamed version of a training camera
+Fujifilm GFX 50S,1435,https://raw.pixls.us/getfile.php/1435,a7124d13910e0241a6b035154bc1fcdb7be4439371d043b1e1950a0251feb51e,50106976,9216,6210,Bayer,0112,
+Fujifilm GFX100 II,7176,https://raw.pixls.us/getfile.php/7176,03cf2a46b6b6b058547bbbbb46f2cd6fd546a7839f082da614a1e295b36368fa,62158752,11808,8754,Bayer,0112,compressed with loss by the camera
+Fujifilm X-A10,3570,https://raw.pixls.us/getfile.php/3570,05309c5434500cc53d5782072cc0dcdd947d2f0a34f0ddcd4656c82cc7803272,24745392,4912,3278,Bayer,0112,
+Fujifilm X-S20,6668,https://raw.pixls.us/getfile.php/6668,4ee64930d06376b793afac901cd5e808cbc666fed3ecc27fb9ac846c05c1edd6,21450304,6336,4182,X-Trans,1101,compressed with loss by the camera
+Fujifilm X-T200,3899,https://raw.pixls.us/getfile.php/3899,8fc8dfa5b4741246287c430010d9699fe6f1e512ac03e14abea72e63cb022051,43072512,6016,4014,Bayer,0112,
+Fujifilm X-T4,3913,https://raw.pixls.us/getfile.php/3913,76f70724b58014fc1c45f6d6f5d0e0781bf08e9537b72de866446bda9a24bb0c,57594176,6384,4182,X-Trans,1101,
+Fujifilm X100VI,7301,https://raw.pixls.us/getfile.php/7301,e9709b98f4ff96b993dbe4ad20eff0accfa709a58559eb4219f59d1e7181934a,49374720,7872,5196,X-Trans,1101,
+Fujifilm XQ2,1844,https://raw.pixls.us/getfile.php/1844,4bce88593f5ae8fc45aeeec8a6dee9a84c773493cc6db9dabdc28744c8ac4b4d,19430400,4096,3012,X-Trans,1211,
+Leica C-Lux,3863,https://raw.pixls.us/getfile.php/3863,286106ec2df65539912709c64e84a9b94686443fe5ea05b8ebada76daa1feb2d,23526912,5488,3664,Bayer,1201,"renamed version of a training camera; older Panasonic format, rounds large differences"
+Nikon Coolpix A1000,4337,https://raw.pixls.us/getfile.php/4337,9b4edd03bbb17d66eacc2a72b30f044969e67666446f3f1ed25e88bb947d4f8a,35241855,4608,3456,Bayer,0112,
+Nikon D2X,9064,https://raw.pixls.us/getfile.php/9064,4d4b89f85bdfef233ef9b8aa7ecfeb609874ab592cb44e777f5b36814df5883c,20297620,4320,2868,Bayer,0112,
+Nikon Z30,5813,https://raw.pixls.us/getfile.php/5813,03d94c1f184c4236ea8f890ab0fe30e91b65965e8b09cebecc397fba081a607f,24635348,5600,3728,Bayer,0112,
+Nikon Z5,4136,https://raw.pixls.us/getfile.php/4136,9870248c45532080c2459f3b52cdcc4a07bc8846ad50cbb81c7c1c6dc5e36d91,30600734,6040,4032,Bayer,0112,
+Nikon Z6 II,4162,https://raw.pixls.us/getfile.php/4162,4c75e683bd4e751615c93842f519579cde8e0e7fbee3cc58ba7f6a1a23f060dc,47216128,6064,4040,Bayer,0112,
+Nikon Z7,2790,https://raw.pixls.us/getfile.php/2790,f0e756dbfd00f3b71cb3d8aa5b9e2e1be32f1052a6c4380e09ebc7c5e7748114,58708188,8288,5520,Bayer,0112,
+Olympus E-P7,5980,https://raw.pixls.us/getfile.php/5980,391b7a28d088f093a93d05c43b82bc8e9403579dea8cdc066d28af53a773d9c5,17888688,5200,3904,Bayer,0112,
+Olympus E-PL9,2533,https://raw.pixls.us/getfile.php/2533,22525e54442f52281d007b5e8a75a2c61f768856699cf5ed697d85e055f2cc4f,15574256,4640,3472,Bayer,0112,
+Olympus XZ-2,1432,https://raw.pixls.us/getfile.php/1432,675fefe7c9e99281783b987889d723b5f46692f5c20e19fed5e422c7c6d2636b,19320944,3984,2986,Bayer,0112,
+Panasonic FZ38,1780,https://raw.pixls.us/getfile.php/1780,67b01feff1eac6502435c27f83201d4b411a2765501f38a83f926d47130fd650,14738944,4060,3018,Bayer,2110,"older Panasonic format, rounds large differences"
+Panasonic GF8,6512,https://raw.pixls.us/getfile.php/6512,fba564af7fae487979f005bf459047e432d5b98ec64d4dc69397695d9a723e67,17538560,4816,3080,Bayer,2110,"older Panasonic format, rounds large differences"
+Panasonic S1 II,8790,https://raw.pixls.us/getfile.php/8790,e50ae28ab990a7997b1f2142e976619d072969186ed4f0095bef0724d2c70563,32839680,6008,4008,Bayer,0112,
+Pentax K-5,1480,https://raw.pixls.us/getfile.php/1480,1fefefbccd73ba05c71f49b724e1f52bb343e2ac4f52f3bc93d828f5ee02cf6c,18852928,4992,3284,Bayer,2110,
+Pentax K-5 II,874,https://raw.pixls.us/getfile.php/874,54fd06e1ae77210fd46d01adc17b31c276dec19ed32b5b04b2f6f43695cb85b7,21956855,4992,3284,Bayer,2110,
+Samsung GX10,1165,https://raw.pixls.us/getfile.php/1165,44cbb7980b320c0920d999758eb8a3f27e6b98dd14afc3dfc135bc8526abda58,16966445,3936,2624,Bayer,0112,renamed version of a training camera
+Sony a99 II,1535,https://raw.pixls.us/getfile.php/1535,be898847ac6da485874d95469bf274df1f8f77f8b8542460464f0f393981b2d2,43712512,8000,5320,Bayer,0112,compressed with loss by the camera
+Sony ILCE-1M2,7834,https://raw.pixls.us/getfile.php/7834,006b477808b3edaaa41e58ce082653a36e544c4ddc0bfe1bc8a6ef39d93d8369,,,,,,not used: the file holds no single-channel mosaic
+Sony RX10,2188,https://raw.pixls.us/getfile.php/2188,1f6c41a1dc6796f880f8b4f9174cd7aecc311e973feb99edf766f9ec570abb03,21048832,5504,3672,Bayer,0112,compressed with loss by the camera
+Sony RX10 III,1118,https://raw.pixls.us/getfile.php/1118,26ccd896f09df29036552ab46f6ef504dce2730e116eb5cfd7c20402f9ff088a,21123584,5504,3672,Bayer,0112,compressed with loss by the camera
+Sony RX100 VII A,8096,https://raw.pixls.us/getfile.php/8096,80adbc5b1cb3342058d5998cf2eda1e6b408565169462d6d26dfe02f0c140b30,21021696,5504,3672,Bayer,0112,renamed version of a training camera; compressed with loss by the camera
+Sony ZV-E10,4855,https://raw.pixls.us/getfile.php/4855,a8633fae9749ca8d2cf2212bda4c352553c24e7140660c1cd324b982e57ab42e,24886016,6048,4024,Bayer,0112,compressed with loss by the camera

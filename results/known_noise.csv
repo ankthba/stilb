@@ -1,0 +1,12 @@
+scene,noise_entropy_bits,jpeg_xl_above,flz_above,stilb_above
+Flat field,6.441,0.099,0.0546,0.011
+Gradient,6.426,0.121,0.064,0.011
+Blurred photograph,5.508,0.199,0.139,0.034
+"Canon 5D Mark IV, reduced",6.082,0.905,0.562,0.406
+"Canon 600D, reduced",6.827,1.072,0.722,0.531
+"Nikon D7200, reduced",7.974,0.544,0.317,0.235
+"Olympus E-PL6, reduced",5.149,0.807,0.616,0.473
+"Panasonic GX1, reduced",5.753,0.778,0.55,0.396
+"Samsung NX2000, reduced",5.974,1.148,0.815,0.608
+"Fujifilm X-T3, reduced",6.992,1.345,0.799,0.349
+"Fujifilm X-Pro3, reduced",7.684,0.935,0.411,0.226
